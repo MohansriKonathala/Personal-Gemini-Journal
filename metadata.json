@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Reflection & Journal Studio",
+  "description": "User-authenticated personal journaling, reflection, and brainstorming studio powered by Gemini 3.6 Flash and Cloud Firestore data isolation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
